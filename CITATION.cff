@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "Si usa este software, por favor cítelo como se indica a continuación."
+title: "AnalisisHipercubo: análisis de fracturamiento y subsidencia diferencial sobre hipercubos InSAR"
+abstract: >-
+  Conjunto de herramientas en Python para el procesamiento posterior de hipercubos
+  de subsidencia InSAR (Sentinel-1/SBAS): cálculo de gradiente y curvatura
+  (Hessiano) del campo de desplazamiento, índice de anisotropía y orientación de
+  discontinuidades, análisis temporal (consolidación de Terzaghi, test de
+  Mann-Kendall, secular vs. estacional) y mapas de susceptibilidad de agrietamiento,
+  con validación no circular contra inventarios de grietas. Pensado para identificar
+  zonas propensas a fracturas/grietas por subsidencia diferencial.
+type: software
+authors:
+  # ADAPTAR: complete nombre(s), apellido(s) y ORCID
+  - family-names: "Salas-García"
+    given-names: "Javier"
+    affiliation: "Universidad Autónoma del Estado de México (UAEMéx)"
+    email: "proyectos@javiersalasg.com"
+    orcid: "https://orcid.org/0000-0002-1297-7893"
+date-released: "2026-06-17"
+version: "1.0.0"
+license: MIT
+keywords:
+  - InSAR
+  - land subsidence
+  - ground fissures
+  - earth fissures
+  - Hessian curvature
+  - Mann-Kendall
+  - susceptibility mapping
+repository-code: "https://github.com/JavierSalasGarcia/AnalisisHipercubo"

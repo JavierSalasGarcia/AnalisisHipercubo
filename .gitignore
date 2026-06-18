@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Datos de entrada/resultado (NUNCA subir)
+*.h5
+*.tif
+*.tiff
+*.asc
+*.shp
+*.dbf
+*.shx
+*.png
+*.csv
+*.kml
+*.log
+exportaciones/
+hipercubo/
+
+# Entorno
+.env
+.vscode/
